@@ -1,0 +1,12 @@
+=== N = 200 ===
+Rust n=200 elapsed=0.0134s checksum=6300
+Python n=200 elapsed=0.6973s checksum=6300
+R n=200 elapsed=0.7600s checksum=6300
+=== N = 400 ===
+Rust n=400 elapsed=0.1346s checksum=12600
+Python n=400 elapsed=6.4557s checksum=12600
+R n=400 elapsed=9.8550s checksum=12600
+=== N = 600 ===
+Rust n=600 elapsed=0.9694s checksum=18900
+Python n=600 elapsed=24.7619s checksum=18900
+R n=600 elapsed=25.7290s checksum=18900
